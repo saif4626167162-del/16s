@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لوحة التحكم</title>
+<link rel="stylesheet" href="style.css?v=no-old-cache-final">
+</head>
+<body>
+<div id="adminLoading" class="login"><h2>لوحة التحكم</h2><p class="muted">جاري الفتح...</p></div>
+<script src="data.js?v=14001"></script>
+<script src="admin.js?v=final-sync"></script>
+<script defer src="firebase-config.js?v=14001"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+<script defer src="firebase-service.js?v=final-sync"></script>
+<script defer src="real-admin-sync.js?v=930000"></script>
+<script>
+setTimeout(function(){
+  var t=document.body.innerText||'';
+  if(t.indexOf('جاري الفتح')>-1 && window.renderLogin){ renderLogin(); }
+},600);
+</script>
+<script src="history-fix.js?v=correct-final"></script>
+<script src="history-only-fix.js?v=history-core-upload"></script>
+<script src="nubdha-images-check.js?v=nubdha-check"></script>
+<script src="admin-image-save-lastfix.js?v=last-image-save"></script>
+<script src="final-no-old-cache.js?v=no-old-cache-final"></script>
+<script src="final-admin-site-sync.js?v=final-sync"></script>
+</body>
+</html>
